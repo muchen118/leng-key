@@ -1,0 +1,90 @@
+<?xml version="1.0"?>
+<AndroidAttestation>
+    <NumberOfKeyboxes>1</NumberOfKeyboxes>
+    <Keybox DeviceID="Xiaomi-ecb3d386f99b">
+        <Key algorithm="ecdsa">
+            <PrivateKey format="pem">
+                -----BEGIN EC PRIVATE KEY-----
+                MHcCAQEEIBbEToG16qxT2zYW7DB9S3GrKa66QyZecRFhJ0EDTGRnoAoGCCqGSM49
+                AwEHoUQDQgAEymIxjs918XgFIQrOl8jRtHpdNtq+21zVbGG/53KII6ppu3SFgMS5
+                HiC0ODBovmVPR8FWMTEA8BGmfxc1WdDiXA==
+                -----END EC PRIVATE KEY-----
+            </PrivateKey>
+            <CertificateChain>
+                <NumberOfCertificates>4</NumberOfCertificates>
+                <Certificate format="pem">
+                    -----BEGIN CERTIFICATE-----
+                    MIICpjCCAk2gAwIBAgIRANOIMgHWuK7MT/GZf9qJdtQwCgYIKoZIzj0EAwIwKTET
+                    MBEGA1UEChMKR29vZ2xlIExMQzESMBAGA1UEAxMJRHJvaWQgQ0EzMB4XDTI2MTIy
+                    ODA4NDExN1oXDTI3MDExMDIyMzUxNVowOTEMMAoGA1UEChMDVEVFMSkwJwYDVQQD
+                    EyBkMzg4MzIwMWQ2YjhhZWNjNGZmMTk5N2ZkYTg5NzZkNDBZMBMGByqGSM49AgEG
+                    CCqGSM49AwEHA0IABMpiMY7PdfF4BSEKzpfI0bR6XTbavttc1Wxhv+dyiCOqabt0
+                    hYDEuR4gtDgwaL5lT0fBVjExAPARpn8XNVnQ4lyjggFEMIIBQDAdBgNVHQ4EFgQU
+                    OeJK4a+D0PZem6YcFFGzUQu5HiwwHwYDVR0jBBgwFoAUHm+PMvcb+YW/suuFYYZ8
+                    Q44ClC4wDwYDVR0TAQH/BAUwAwEB/zAOBgNVHQ8BAf8EBAMCAgQwgdwGCisGAQQB
+                    1nkCAR4Egc2lARiAA2ZYaWFvbWkFpQFoQVBQUk9WRUQCeEA0ZDdkYmUxNzU1MTA2
+                    MjllYzZiMmU5YjcyNWRmYmM3ZmQ1NDE5OWNiYWU4MDU4ZjBhOGVlMWViNjFhYjJm
+                    YTY1A2hBUFBST1ZFRAR4UVJlZG1pL2R1Y2hhbXAvZHVjaGFtcDoxNi9CUDJBLjI1
+                    MDYwNS4wMzEuQTMvT1MzLjAuMzAzLjAuV05MQ05YTTp1c2VyL3JlbGVhc2Uta2V5
+                    cwZlUEhPTkUHGgE1Jc0IZWdyZWVuMAoGCCqGSM49BAMCA0cAMEQCIF0zd455HGro
+                    qMZI5MwRGSTkV7wU7ZCpI1n3qYYGAblZAiB7Pl73Ld34aJWADsf7eXYyI6ozZE4R
+                    Gt2DwrXePTL6Sw==
+                    -----END CERTIFICATE-----
+                </Certificate>
+                <Certificate format="pem">
+                    -----BEGIN CERTIFICATE-----
+                    MIIC8TCCAnagAwIBAgIUAMCx8cYyjflSaAKdvMTDHg936VUwCgYIKoZIzj0EAwMw
+                    KTETMBEGA1UEChMKR29vZ2xlIExMQzESMBAGA1UEAxMJRHJvaWQgQ0EyMB4XDTI2
+                    MTIyOTExNTczOVoXDTI3MDMwOTExNTczOFowKTETMBEGA1UEChMKR29vZ2xlIExM
+                    QzESMBAGA1UEAxMJRHJvaWQgQ0EzMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE
+                    MxXqty6Dmj3OS6Neu1lrrx3zJgWtmOoPYelLcOIMsJU+2XcoYuEL5McFjW75EzY5
+                    w3+ZdJLOS5WiEUfdTMUNEqOCAXowggF2MA4GA1UdDwEB/wQEAwICBDAPBgNVHRMB
+                    Af8EBTADAQH/MB0GA1UdDgQWBBQeb48y9xv5hb+y64VhhnxDjgKULjAfBgNVHSME
+                    GDAWgBTMylCGTGvbSgbqpexMK0tibNtdkzCBjQYIKwYBBQUHAQEEgYAwfjB8Bggr
+                    BgEFBQcwAoZwaHR0cDovL3ByaXZhdGVjYS1jb250ZW50LTY5ZWZmYmY5LTAwMDAt
+                    MmUxNi05MjdlLWM4MmFkZDZiYTUwOC5zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2Zh
+                    ZGI0NDE0MjNkMGU3MzQ1NWEyL2NhLmNydDCBggYDVR0fBHsweTB3oHWgc4ZxaHR0
+                    cDovL3ByaXZhdGVjYS1jb250ZW50LTY5ZWZmYmY5LTAwMDAtMmUxNi05MjdlLWM4
+                    MmFkZDZiYTUwOC5zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2ZhZGI0NDE0MjNkMGU3
+                    MzQ1NWEyL2NybC5jcmwwCgYIKoZIzj0EAwMDaQAwZgIxALxFHCEEljdc5bbSgrMZ
+                    UGwiByedcwHcej4xt6Q9Fh5kSq2nunt4x7CIxsXW80hbiwIxAO+nHvm+0SL9bt95
+                    Y6D/5xfwXVcmLVuTqVp2v3xqvR24igVsthf4gQ9QF6uTk6TtXQ==
+                    -----END CERTIFICATE-----
+                </Certificate>
+                <Certificate format="pem">
+                    -----BEGIN CERTIFICATE-----
+                    MIICZjCCAeugAwIBAgIRAJJCUBkZA+O6ZTIO/WoghfswCgYIKoZIzj0EAwMwUjEc
+                    MBoGA1UEAwwTS2V5IEF0dGVzdGF0aW9uIENBMTEQMA4GA1UECwwHQW5kcm9pZDET
+                    MBEGA1UECgwKR29vZ2xlIExMQzELMAkGA1UEBhMCVVMwHhcNMjYwMjA5MTk1OTE4
+                    WhcNMjkwMjA4MTk1OTE4WjApMRMwEQYDVQQKEwpHb29nbGUgTExDMRIwEAYDVQQD
+                    EwlEcm9pZCBDQTIwdjAQBgcqhkjOPQIBBgUrgQQAIgNiAARC/mEw6jlnw7u6Y3iP
+                    UoD+niBmQFeHqMWXxFO+uTvgfD3YGRzTqP8Z2XPFg6PFuS1cAmLULwQWegHx10nm
+                    qBn7u0IgjwDxFCQRV1oAGLDqvOxBNS5j/oYHAn9qyT+vsLWjga0wgaowHwYDVR0j
+                    BBgwFoAUUjK7LPtGQ5vc1oGpDmVm4DRB6kAwRwYDVR0fBEAwPjA8oDqgOIY2aHR0
+                    cHM6Ly9hbmRyb2lkLmdvb2dsZWFwaXMuY29tL2F0dGVzdGF0aW9uL2tleV9jYTEu
+                    Y3JsMA4GA1UdDwEB/wQEAwIBBjAdBgNVHQ4EFgQUzMpQhkxr20oG6qXsTCtLYmzb
+                    XZMwDwYDVR0TAQH/BAUwAwEB/zAKBggqhkjOPQQDAwNpADBmAjEA9NvAWPq1mST9
+                    Uj/1NzxJOcBNWj3lBKBS0ww1CsdIx17MPWJV9+LsbjeSz6QYc1SOAjEAsBfNai09
+                    FaG9SgfRCCk3UDT9scDP7+DYqvoQMTGR4/68u32l2b1oEkEukrwYXHsi
+                    -----END CERTIFICATE-----
+                </Certificate>
+                <Certificate format="pem">
+                    -----BEGIN CERTIFICATE-----
+                    MIICIjCCAaigAwIBAgIRAISp0Cl7DrWK5/8OgN52BgUwCgYIKoZIzj0EAwMwUjEc
+                    MBoGA1UEAwwTS2V5IEF0dGVzdGF0aW9uIENBMTEQMA4GA1UECwwHQW5kcm9pZDET
+                    MBEGA1UECgwKR29vZ2xlIExMQzELMAkGA1UEBhMCVVMwHhcNMjUwNzE3MjIzMjE4
+                    WhcNMzUwNzE1MjIzMjE4WjBSMRwwGgYDVQQDDBNLZXkgQXR0ZXN0YXRpb24gQ0Ex
+                    MRAwDgYDVQQLDAdBbmRyb2lkMRMwEQYDVQQKDApHb29nbGUgTExDMQswCQYDVQQG
+                    EwJVUzB2MBAGByqGSM49AgEGBSuBBAAiA2IABCPaI3FO3z5bBQo8cuiEas4HjqCt
+                    G/mLFfRT0MsIssPBEEU5Cfbt6sH5yOAxqEi5QagpU1yX4HwnGb7OtBYpDTB57uH5
+                    Eczm34A5FNijV3s0/f0UPl7zbJcTx6xwqMIRq6NCMEAwDwYDVR0TAQH/BAUwAwEB
+                    /zAOBgNVHQ8BAf8EBAMCAQYwHQYDVR0OBBYEFFIyuyz7RkOb3NaBqQ5lZuA0QepA
+                    MAoGCCqGSM49BAMDA2gAMGUCMETfjPO/HwqReR2CS7p0ZWoD/LHs6hDi422opifH
+                    EUaYLxwGlT9SLdjkVpz0UUOR5wIxAIoGyxGKRHVTpqpGRFiJtQEOOTp/+s1GcxeY
+                    uR2zh/80lQyu9vAFCj6E4AXc+osmRg==
+                    -----END CERTIFICATE-----
+                </Certificate>
+            </CertificateChain>
+        </Key>
+    </Keybox>
+</AndroidAttestation>

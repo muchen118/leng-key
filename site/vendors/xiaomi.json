@@ -1,10 +1,10 @@
 {
-  "id": "937d2cb3e1",
-  "version": "937d2cb3e1",
-  "name": "RKP-Xiaomi-22B3D22D.xml",
-  "url": "https://raw.githubusercontent.com/muchen118/leng-key/main/site/keys/937d2cb3e1.xml",
-  "sha256": "937d2cb3e1dcda4b22187b504759756f51ef3221c9f0c7d4e5b9bb24bc3dfbb9",
-  "expires": "2027-01-11 14:25:57",
+  "id": "548d7fbb2a",
+  "version": "548d7fbb2a",
+  "name": "RKP-Xiaomi-37045B19.xml",
+  "url": "https://raw.githubusercontent.com/muchen118/leng-key/main/site/keys/548d7fbb2a.xml",
+  "sha256": "548d7fbb2a94b463946e6a01297a8f43b9332b1949197b59e0d228f6e2cab571",
+  "expires": "2027-01-11 17:24:52",
   "vendor": "Xiaomi",
   "rkp": true,
   "three_green": true
