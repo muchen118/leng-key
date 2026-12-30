@@ -1,0 +1,6 @@
+id=kb_auto_sync
+name=Keybox Auto Sync
+version=v1.0.10
+versionCode=110
+author=OpenUncensored
+description=自动拉取并校验最新的有效 keybox（自建池 / lonixbox / TAKR 镜像 / kp-keybox），写入 Tricky Store / TEESimulator / OhMyKeymint / CustomMyKeymint。点“操作”立即同步。

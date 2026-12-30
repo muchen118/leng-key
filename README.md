@@ -1,3 +1,17 @@
+# 冷key
+
+冷key = 自建 Android keybox 密钥池 + 手机自动同步模块。
+
+- `pool.py` / `site/` / `.github/workflows/keypool.yml`：密钥池，每 3 小时自动收集、验证、排序并发布三绿 key。
+- `module/`：Magisk / KernelSU / APatch 模块 `Keybox Auto Sync`（v1.0.10），自动从本池（或 lonixbox / rawbin / kp-keybox）拉取并校验 keybox，写入 OhMyKeymint / CustomMyKeymint / Tricky Store / TEESimulator；详见 [`module/README.md`](module/README.md)。
+- 手机模块默认池地址：`https://raw.githubusercontent.com/muchen118/leng-key/main/site/latest.json`
+
+## 许可证
+
+MIT，见 [LICENSE](LICENSE)。
+
+---
+
 # KeyPool —— 自建 keybox 密钥池
 
 把各公开源的 keybox 收集起来，逐份验证、去重、排序，然后发布成自己的
