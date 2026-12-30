@@ -15,3 +15,6 @@ Desktop.ini
 .DS_Store
 ~$*
 *.tmp
+__pycache__/
+.cache/
+.tmp-site/
