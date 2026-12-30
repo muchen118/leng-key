@@ -766,10 +766,14 @@ def build(args) -> int:
     vendors_dir = out_dir / "vendors"
     vendors_dir.mkdir(parents=True, exist_ok=True)
     for old in vendors_dir.glob("*.json"):
-        if old.stem not in vendors:
+        if old.stem not in vendors and old.stem != "index":
             old.unlink()
     for slug, e in vendors.items():
         (vendors_dir / f"{slug}.json").write_text(json.dumps(e, ensure_ascii=False, indent=2), encoding="utf-8")
+    (vendors_dir / "index.json").write_text(
+        json.dumps({"schema": "keypool-vendors/1", "generated_at": iso(now), "vendors": sorted(vendors.keys())}, ensure_ascii=False, separators=(",", ":")),
+        encoding="utf-8",
+    )
 
     # 所有三绿 key，一行一个 JSON（供不认识机型时随机挑）
     (out_dir / "green.jsonl").write_text(

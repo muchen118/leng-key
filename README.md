@@ -41,6 +41,7 @@
 |---|---|
 | `site/latest.json` | 当前最优的一份：三绿优先 → RKP 优先 → 到期最晚，含下载 `url` 和 `sha256` |
 | `site/vendors/<厂商>.json` | 每个厂商各一份最佳 key（同样格式），如 `vendors/oneplus.json`、`vendors/xiaomi.json` |
+| `site/vendors/index.json` | 当前池里实际有哪些厂商的索引，手机端可据此跳过不存在的厂商文件 |
 | `site/green.jsonl` | 全部三绿 key，一行一个 JSON，供不认识的机型随机挑 |
 | `site/status.json` | 精简状态表：按叶证书序列号列出 `status`（`OK` / `REVOKED` / `UNKNOWN`）、`three_green`、`expires`，供手机端模块核对当前 key |
 | `site/catalog.json` | 全部有效 key 的列表 + 统计 + 各自的 g1/g2/g3、厂商、到期时间、来源 |
