@@ -1,11 +1,11 @@
 {
   "schema": "keypool/1",
-  "generated_at": "2026-12-31T09:55:20Z",
+  "generated_at": "2026-12-31T19:09:22Z",
   "counts": {
-    "total": 179,
-    "rkp": 179,
+    "total": 178,
+    "rkp": 178,
     "static": 0,
-    "three_green": 178,
+    "three_green": 177,
     "revoked": 0,
     "revocation_unknown": 0,
     "rejected": 0
@@ -13,13 +13,12 @@
   "crl": {
     "source": "https://android.googleapis.com/attestation/status",
     "count": 1827,
-    "synced_at": "2026-12-31T09:55:20Z"
+    "synced_at": "2026-12-31T19:09:22Z"
   },
   "latest": "b521d89928",
   "vendors": {
     "xiaomi": "b521d89928",
-    "oneplus": "86b19d911c",
-    "realme": "0b582ad2ee"
+    "oneplus": "86b19d911c"
   },
   "items": [
     {
@@ -9361,59 +9360,6 @@
       "id": "b362435ac1",
       "key_file": "keys/b362435ac1.xml",
       "name": "RKP-OnePlus-679AF1F8.xml",
-      "format": "rkp"
-    },
-    {
-      "source": "rawin",
-      "version": "TAKR/77",
-      "url": "https://rawbin.dpejoh.com/key/TAKR/77",
-      "kind": "rawin",
-      "sha_hint": null,
-      "vendor_hint": null,
-      "expires_hint": "2026-12-31T18:04:35Z",
-      "sha256": "0b582ad2ee4c1a558252602ce5ae1ac118af8f1a91b7d3a90ee4731d2bc92dcc",
-      "size": 5942,
-      "ok": true,
-      "device_id": "ce8239340c3084e503dc95ca956c670d",
-      "algorithm": "ecdsa",
-      "serial": "CE8239340C3084E503DC95CA956C670D",
-      "cert_count": 4,
-      "chain_depth": 4,
-      "leaf_not_before": "2026-12-18T09:38:32Z",
-      "leaf_not_after": "2026-12-31T18:04:35Z",
-      "leaf_issuer": "CN=Droid CA3,O=Google LLC",
-      "root_subject": "C=US,O=Google LLC,OU=Android,CN=Key Attestation CA1",
-      "root_fp": "6d9db4ce6c5c0b293166d08986e05774a8776ceb525d9e4329520de12ba4bcc0",
-      "root_verified": true,
-      "rkp_info": {
-        "manufacturer": "realme",
-        "state": "APPROVED",
-        "device_type": "PHONE",
-        "digest": "71647f286d77ffc935e41b757632a57452e88cb548e71d4012cac55bc9420e3f",
-        "batch": 32,
-        "date": 20260701,
-        "color": "orange"
-      },
-      "rkp": true,
-      "attestation": {},
-      "vendor": "realme",
-      "model": "PHONE",
-      "boot_state": "APPROVED",
-      "device_locked": null,
-      "g3": true,
-      "g1": true,
-      "revocation": "ok",
-      "g2": true,
-      "three_green": true,
-      "sources": [
-        {
-          "source": "rawin",
-          "version": "TAKR/77"
-        }
-      ],
-      "id": "0b582ad2ee",
-      "key_file": "keys/0b582ad2ee.xml",
-      "name": "RKP-realme-CE823934.xml",
       "format": "rkp"
     },
     {
