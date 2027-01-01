@@ -1,6 +1,6 @@
 {
   "schema": "keypool/1",
-  "generated_at": "2027-01-01T10:24:16Z",
+  "generated_at": "2027-01-01T19:09:15Z",
   "counts": {
     "total": 177,
     "rkp": 177,
@@ -13,7 +13,7 @@
   "crl": {
     "source": "https://android.googleapis.com/attestation/status",
     "count": 1827,
-    "synced_at": "2027-01-01T10:24:16Z"
+    "synced_at": "2027-01-01T19:09:15Z"
   },
   "latest": "b521d89928",
   "vendors": {
