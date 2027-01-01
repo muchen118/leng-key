@@ -1,11 +1,11 @@
 {
   "schema": "keypool/1",
-  "generated_at": "2026-12-31T19:09:22Z",
+  "generated_at": "2027-01-01T01:43:40Z",
   "counts": {
-    "total": 178,
-    "rkp": 178,
+    "total": 177,
+    "rkp": 177,
     "static": 0,
-    "three_green": 177,
+    "three_green": 176,
     "revoked": 0,
     "revocation_unknown": 0,
     "rejected": 0
@@ -13,7 +13,7 @@
   "crl": {
     "source": "https://android.googleapis.com/attestation/status",
     "count": 1827,
-    "synced_at": "2026-12-31T19:09:22Z"
+    "synced_at": "2027-01-01T01:43:40Z"
   },
   "latest": "b521d89928",
   "vendors": {
@@ -9303,63 +9303,6 @@
       "id": "6bb06c127a",
       "key_file": "keys/6bb06c127a.xml",
       "name": "RKP-Xiaomi-FA8A808F.xml",
-      "format": "rkp"
-    },
-    {
-      "source": "lonix",
-      "version": "evoker-202612210722-2",
-      "url": "https://lonixbox.xyz/kb/keybox-evoker-202612210722-2.xml",
-      "kind": "xml",
-      "sha_hint": "b362435ac178bcaaefe3ba5845b92aeeaacb984dffc64adbeab28b6ac9fe2f81",
-      "vendor_hint": null,
-      "expires_hint": "2026-12-31 19:59",
-      "sha256": "b362435ac178bcaaefe3ba5845b92aeeaacb984dffc64adbeab28b6ac9fe2f81",
-      "size": 4723,
-      "ok": true,
-      "device_id": "t.me/keyboxstrong @evokerr",
-      "algorithm": "ecdsa",
-      "serial": "679AF1F8AEB185BD2E5F6A055A8B5FAB",
-      "cert_count": 4,
-      "chain_depth": 4,
-      "leaf_not_before": "2026-12-16T17:01:00Z",
-      "leaf_not_after": "2026-12-31T19:59:28Z",
-      "leaf_issuer": "CN=Droid CA3,O=Google LLC",
-      "root_subject": "C=US,O=Google LLC,OU=Android,CN=Key Attestation CA1",
-      "root_fp": "6d9db4ce6c5c0b293166d08986e05774a8776ceb525d9e4329520de12ba4bcc0",
-      "root_verified": true,
-      "rkp_info": {
-        "manufacturer": "OnePlus",
-        "state": "APPROVED",
-        "device_type": "PHONE",
-        "digest": "9cd705481d5af06c9b74f268b66ddda70fe8186affb7e07c1b436955b1c032a7",
-        "batch": 8,
-        "date": 20250901,
-        "color": "orange"
-      },
-      "rkp": true,
-      "attestation": {},
-      "vendor": "OnePlus",
-      "model": "PHONE",
-      "boot_state": "APPROVED",
-      "device_locked": null,
-      "g3": true,
-      "g1": true,
-      "revocation": "ok",
-      "g2": true,
-      "three_green": true,
-      "sources": [
-        {
-          "source": "lonix",
-          "version": "evoker-202612210722-2"
-        },
-        {
-          "source": "rawin",
-          "version": "TAKR/79"
-        }
-      ],
-      "id": "b362435ac1",
-      "key_file": "keys/b362435ac1.xml",
-      "name": "RKP-OnePlus-679AF1F8.xml",
       "format": "rkp"
     },
     {
